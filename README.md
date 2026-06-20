@@ -2,6 +2,12 @@
 
 Advanced Python-based port scanner designed for network reconnaissance and security analysis.
 
+
+![Main](<img width="932" height="685" alt="image" src="https://github.com/user-attachments/assets/b4cf60f0-1538-4df8-a0da-c025c4fa5c89" />
+)
+
+
+
 ## Features
 
 ✅ TCP Scanner
@@ -38,9 +44,8 @@ sudo python scanner.py
 
 ## Screenshots
 
-![Main](images/screenshot1.png)
-
-![Results](images/screenshot2.png)
+![how to use](<img width="772" height="542" alt="image" src="https://github.com/user-attachments/assets/4e100b8d-4b2b-4ae4-936a-49a6eab9bec0" />
+)
 
 ## Disclaimer
 
